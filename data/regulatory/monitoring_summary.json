@@ -1,7 +1,7 @@
 {
   "overall_regulatory_freshness": "CURRENT",
-  "last_global_check_at": "2026-12-10T06:14:59Z",
-  "last_successful_check_at": "2026-12-10T06:14:59Z",
+  "last_global_check_at": "2026-12-11T08:03:51Z",
+  "last_successful_check_at": "2026-12-11T08:03:51Z",
   "sources_current": 2,
   "sources_stale": 0,
   "sources_failed": 0,
@@ -12,7 +12,7 @@
   "regulatory_conflicts": 0,
   "review_required": true,
   "reviewable_new_changes": 1,
-  "generated_at": "2026-12-10T06:15:11Z",
+  "generated_at": "2026-12-11T08:04:00Z",
   "fail_safe_state": null,
   "state_source": "durable_persisted_state",
   "consecutive_fetch_failures": 0,
