@@ -1,12 +1,12 @@
 # Regulatory change report
 
-Generated at: 2026-12-19T19:49:40Z
+Generated at: 2026-12-20T20:01:16Z
 Overall freshness: CURRENT
 Review required: True
 
 ## Reviewable changes
 
-### chg_src_tw_twse_portal_20261219T194930Z
+### chg_src_tw_twse_portal_20261220T200109Z
 - source_id: `src_tw_twse_portal`
 - change_type: `POTENTIAL_REGULATORY_CHANGE`
 - previous_hash: `dca8a2bdc9b4cfd9c049dc3f48692cff0bff1b010d6a48383b2ec1821d1f289f`
