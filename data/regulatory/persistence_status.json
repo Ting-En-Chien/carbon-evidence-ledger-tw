@@ -1,6 +1,6 @@
 {
   "status": "OK",
-  "persisted_at": "2026-12-24T21:17:01Z",
+  "persisted_at": "2026-12-25T21:18:22Z",
   "destination": "/home/runner/work/carbon-evidence-ledger-tw/carbon-evidence-ledger-tw/data/regulatory/durable_state",
   "files": [
     "source_freshness_state.csv",
