@@ -21,8 +21,8 @@ src_tw_fsc_roadmap_press_20230817,,,,,,,,,0,CHECK_DUE,,portal_or_doc,portal_or_d
 src_tw_tpex_qa_20250402,,,,,,,,,0,CHECK_DUE,,portal_or_doc,portal_or_doc,SUPPLEMENTARY
 src_tw_fsc_portal,,,,,,,,,0,CHECK_DUE,,portal_or_doc,portal_or_doc,SUPPLEMENTARY
 src_tw_sfb_portal,,,,,,,,,0,CHECK_DUE,,portal_or_doc,portal_or_doc,SUPPLEMENTARY
-src_tw_twse_portal,2026-12-30T23:51:54Z,2026-12-30T23:51:54Z,2026-12-30T23:51:54Z,"""6aeae763-4bae0""","Wed, 04 Nov 2026 08:05:55 GMT",46b8975162a9e2eaa714d9359bc7673e0b18b0247b644b7f38855e17d4b05046,OK,,0,AUTOMATED_CURRENT,2027-01-06T23:51:54Z,portal_or_doc,portal_or_doc,CRITICAL
-src_tw_tpex_portal,2026-12-30T23:51:57Z,2026-12-30T23:51:57Z,2026-12-30T23:51:57Z,"""6b34da83-746c2""","Wed, 30 Dec 2026 10:18:43 GMT",449cac61b5c49475f69632fbea73cc905fdd96617e663fd5365375e7ee75db42,OK,,0,AUTOMATED_CURRENT,2027-01-06T23:51:57Z,portal_or_doc,portal_or_doc,CRITICAL
+src_tw_twse_portal,2026-12-31T21:51:49Z,2026-12-31T21:51:49Z,2026-12-31T21:51:49Z,"""6aeae763-4bae0""","Wed, 04 Nov 2026 08:05:55 GMT",46b8975162a9e2eaa714d9359bc7673e0b18b0247b644b7f38855e17d4b05046,OK,,0,AUTOMATED_CURRENT,2027-01-07T21:51:49Z,portal_or_doc,portal_or_doc,CRITICAL
+src_tw_tpex_portal,2026-12-31T21:51:52Z,2026-12-31T21:51:52Z,2026-12-31T21:51:52Z,"""6b34da83-746c2""","Wed, 30 Dec 2026 10:18:43 GMT",449cac61b5c49475f69632fbea73cc905fdd96617e663fd5365375e7ee75db42,OK,,0,AUTOMATED_CURRENT,2027-01-07T21:51:52Z,portal_or_doc,portal_or_doc,CRITICAL
 src_tw_moenv_ghg_registry,,,,,,,POLICY_SKIPPED,bootstrap: regulatory portal MANUAL_REFERENCE,0,MANUALLY_VERIFIED,,portal_or_doc,portal_or_doc,SUPPLEMENTARY
 src_tw_moenv_ghg_open_data,2026-08-12T15:19:53Z,,,,,,CREDENTIAL_REQUIRED,Missing required credential env MOENV_API_KEY; no HTTP attempted.,0,MANUAL_ACCESS_REQUIRED,2027-08-12T15:19:53Z,GHG_P_01,GHG_P_01,SUPPLEMENTARY
 src_tw_moenv_oaout,,,,,,,,,0,CHECK_DUE,,portal_or_doc,portal_or_doc,SUPPLEMENTARY
