@@ -1,12 +1,12 @@
 # Regulatory change report
 
-Generated at: 2027-01-01T22:14:50Z
+Generated at: 2027-01-02T20:43:37Z
 Overall freshness: CURRENT
 Review required: True
 
 ## Reviewable changes
 
-### chg_src_tw_twse_portal_20270101T221443Z
+### chg_src_tw_twse_portal_20270102T204329Z
 - source_id: `src_tw_twse_portal`
 - change_type: `POTENTIAL_REGULATORY_CHANGE`
 - previous_hash: `dca8a2bdc9b4cfd9c049dc3f48692cff0bff1b010d6a48383b2ec1821d1f289f`
@@ -17,7 +17,7 @@ Review required: True
 - activation_status: `NOT_ACTIVATED`
 - notes: Detected change recorded; legal rules are NOT auto-activated.
 
-### chg_src_tw_tpex_portal_20270101T221446Z
+### chg_src_tw_tpex_portal_20270102T204331Z
 - source_id: `src_tw_tpex_portal`
 - change_type: `POTENTIAL_REGULATORY_CHANGE`
 - previous_hash: `121721d463f53715750768ec82cb6e4d09abca5ebb47665fe655de83a7981796`
